@@ -44,7 +44,7 @@ No proposals submitted yet.
 ## How updates work
 
 - Submit Environment files to `proposals/environment/<slug>.md` and Task files to `proposals/task/<slug>.md` in your PR branch. Keep one proposal file per PR and preserve the template's field labels.
-- PR and review events refresh the list, with a scheduled backup every 15 minutes. Domains and summaries come from the proposal file. Missing metadata is flagged for the author to correct in the same PR.
+- PR lifecycle and routing updates refresh the list. A trusted default-branch poll reads current reviews every 5 minutes, subject to GitHub scheduling delays; fork workflow approval is not needed for review synchronization. Domains and summaries come from the proposal file. Missing metadata is flagged for correction in the same PR.
 - Review results and maintainer stage labels are synchronized separately. Only a merged PR is Accepted. Closing without merging is Closed; plan approval keeps the PR open.
 - Environment v1 is due 14 calendar days after the first plan approval. Submission is subject to review; it is not acceptance. Only a maintainer can record a deadline extension with a reason.
 
